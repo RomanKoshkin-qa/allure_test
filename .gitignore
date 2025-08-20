@@ -1,4 +1,6 @@
 # Byte-compiled / optimized / DLL files
+#allure
+tests/allure_results
 __pycache__/
 *.py[codz]
 *$py.class
